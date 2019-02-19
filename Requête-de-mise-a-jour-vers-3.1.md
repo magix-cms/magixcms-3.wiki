@@ -14,3 +14,5 @@
 `ALTER TABLE `mc_catalog_cat_content`  ADD `alt_img` VARCHAR(70) NULL DEFAULT NULL  AFTER `content_cat`,  ADD `title_img` VARCHAR(70) NULL DEFAULT NULL  AFTER `alt_img`,  ADD `caption_img` VARCHAR(125) NULL DEFAULT NULL  AFTER `title_img`;`
 ### Produit
 `ALTER TABLE `mc_catalog_product_img_content` ADD `caption_img` VARCHAR(125) NULL AFTER `title_img`;`
+### longname
+`ALTER TABLE `mc_catalog_product_content`  ADD `longname_p` VARCHAR(125) NULL DEFAULT NULL  AFTER `name_p`;`
