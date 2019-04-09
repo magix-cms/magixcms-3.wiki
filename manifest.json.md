@@ -1,6 +1,7 @@
 ## Un exemple de manifest.json
 Le manifeste de l'application Web est un simple fichier JSON qui informe le navigateur de votre application Web et de la manière dont elle doit se comporter lorsqu'elle est "installée" sur le périphérique mobile ou le bureau de l'utilisateur. Chrome ou firefox ont besoin d'un fichier manifest.json pour afficher l'invite Ajouter à l'écran d'accueil.
-`{
+```json
+{
     "name": "Magix CMS",
     "short_name": "Magix CMS",
     "start_url": "../../",
