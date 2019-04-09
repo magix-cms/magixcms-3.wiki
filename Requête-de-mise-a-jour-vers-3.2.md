@@ -1,3 +1,4 @@
+**Il faut au préalable avoir fait la mise a jour vers la 3.1**
 ### Table pour le module logo: 
 `CREATE TABLE IF NOT EXISTS `mc_logo` (`
   ``id_logo` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT,`
