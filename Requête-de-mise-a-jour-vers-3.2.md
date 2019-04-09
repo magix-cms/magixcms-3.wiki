@@ -1,4 +1,4 @@
-**Il faut au préalable avoir fait la mise a jour vers la 3.1**
+**Il faut au préalable avoir fait la mise a jour vers la [3.1](https://github.com/magix-cms/magixcms-3/wiki/Requ%C3%AAte-de-mise-a-jour-vers-3.1)**
 
 ### Table pour le module logo: 
 ```sql
