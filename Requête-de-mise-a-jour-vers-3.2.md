@@ -1,7 +1,8 @@
 **Il faut au préalable avoir fait la mise a jour vers la 3.1**
 
 ### Table pour le module logo: 
-`CREATE TABLE IF NOT EXISTS `mc_logo` (`
+```sql
+CREATE TABLE IF NOT EXISTS `mc_logo` (`
   ``id_logo` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT,`
   ``img_logo` varchar(125) DEFAULT NULL,`
   ``active_logo` smallint(1) NOT NULL DEFAULT '0',`
@@ -25,19 +26,23 @@
 
 ### Ajoute le module logo dans la table des modules: 
 
-`INSERT INTO `mc_module` (`id_module`, `class_name`, `name`) VALUES`
+```sql
+INSERT INTO `mc_module` (`id_module`, `class_name`, `name`) VALUES`
 `(NULL, 'backend_controller_logo', 'logo');`
 
 ### Ajoute les permissions au module logo : 
 _Cette ligne n'est pas nécessaire, il est préférable de mettre les permissions depuis le backoffice_
-`INSERT INTO `mc_admin_access` (`id_access`, `id_role`, `id_module`, `view`, `append`, `edit`, `del`, `action`) VALUES`
+```sql
+INSERT INTO `mc_admin_access` (`id_access`, `id_role`, `id_module`, `view`, `append`, `edit`, `del`, `action`) VALUES`
 `(NULL, 1, 21, 1, 1, 1, 1, 1);`
 
 ### Modification de la colonne module_img dans mc_config_img : 
-`ALTER TABLE `mc_config_img` CHANGE `module_img` `module_img` ENUM('catalog','news','pages','logo','plugins') CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL;`
+```sql
+ALTER TABLE `mc_config_img` CHANGE `module_img` `module_img` ENUM('catalog','news','pages','logo','plugins') CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL;`
 
 ### Ajout des nouveaux éléments pour le logo et placeholder : 
-`INSERT INTO `mc_config_img` (`id_config_img`, `module_img`, `attribute_img`, `width_img`, `height_img`, `type_img`, `resize_img`) VALUES`
+```sql
+INSERT INTO `mc_config_img` (`id_config_img`, `module_img`, `attribute_img`, `width_img`, `height_img`, `type_img`, `resize_img`) VALUES`
 `(NULL, 'logo', 'logo', '500', '121', 'large', 'adaptive'),`
 `(NULL, 'logo', 'logo', '480', '105', 'medium', 'adaptive'),`
 `(NULL, 'logo', 'logo', '229', '50', 'small', 'adaptive'),`
