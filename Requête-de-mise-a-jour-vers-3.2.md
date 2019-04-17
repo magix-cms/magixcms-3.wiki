@@ -58,3 +58,22 @@ VALUES``(NULL, 'logo', 'logo', '500', '121', 'large', 'adaptive'),`
 `(NULL, 'logo', 'category', '500', '309', 'medium', 'adaptive'),`
 `(NULL, 'logo', 'product', '500', '309', 'medium', 'adaptive');
 ```
+### Ajout de la table pour les traductions des horaires d'ouverture
+```sql
+CREATE TABLE IF NOT EXISTS `mc_about_op_content` (
+  `id_content` int(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+  `id_lang` smallint(3) UNSIGNED NOT NULL,
+  `text_mo` text,
+  `text_tu` text,
+  `text_we` text,
+  `text_th` text,
+  `text_fr` text,
+  `text_sa` text,
+  `text_su` text,
+  PRIMARY KEY (`id_content`),
+  KEY `id_lang` (`id_lang`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
+
+ALTER TABLE `mc_about_op_content`
+  ADD CONSTRAINT `mc_about_op_content_ibfk_1` FOREIGN KEY (`id_lang`) REFERENCES `mc_lang` (`id_lang`) ON DELETE CASCADE ON UPDATE CASCADE;
+```
