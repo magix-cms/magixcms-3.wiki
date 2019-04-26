@@ -77,3 +77,7 @@ CREATE TABLE IF NOT EXISTS `mc_about_op_content` (
 ALTER TABLE `mc_about_op_content`
   ADD CONSTRAINT `mc_about_op_content_ibfk_1` FOREIGN KEY (`id_lang`) REFERENCES `mc_lang` (`id_lang`) ON DELETE CASCADE ON UPDATE CASCADE;
 ```
+Update version
+```sql
+UPDATE `mc_setting` SET `value` = '3.2.0' WHERE `name` = "magix_version";
+```
