@@ -1,4 +1,4 @@
-Pour obtenir une galerie d'image dans Tinymce, vous pouvez utiliser nos exemples : 
+Pour obtenir une galerie d'image dans Tinymce, vous pouvez utiliser un de nos exemples : 
 ## Galerie 
 
 ```html
